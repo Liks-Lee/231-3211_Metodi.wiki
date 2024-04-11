@@ -9,8 +9,7 @@
 ## Репозиторий
 Диаграмма GitHub
 
-![image](https://github.com/Liks-Lee/231-3211_Metodi/assets/146101946/6bfa281e-5578-49e8-8622-1a5dbcda9c2e)
-
+![Диаграмма GitHub](https://github.com/Liks-Lee/231-3211_Metodi/assets/146101946/dbcce708-f082-4c31-988f-76b0d967cab5)
 
 ## Роли в команде
 `GitHub` - Егорова Ксения
