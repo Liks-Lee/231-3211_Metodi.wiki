@@ -21,4 +21,5 @@
 `База данных` - 
 
 ## [Документация](https://github.com/Liks-Lee/231-3211_Metodi/wiki/Документация)
+## [Ход работы](https://github.com/Liks-Lee/231-3211_Metodi/wiki/Ход-работы)
 
