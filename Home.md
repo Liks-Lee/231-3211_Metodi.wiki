@@ -4,7 +4,7 @@
 * _[Егорова Ксения](https://github.com/Liks-Lee)_
 * _[Замятин Алексей](https://github.com/WaspeR02)_
 * _[Косарева Светлана](https://github.com/svetlana1212)_
-* _[Базрова Анжелина]()_
+* _[Базрова Анжелина](https://github.com/anj0826)_
 * _[Квиткина Ульяна](https://github.com/Pureshca)_
 
 ## Репозиторий
