@@ -41,7 +41,6 @@
 `База данных` - Квиткина Ульяна
 
 ## [Диаграммы](https://github.com/Liks-Lee/231-3211_Metodi/wiki/Диаграммы)
-## [Документация](https://github.com/Liks-Lee/231-3211_Metodi/wiki/Документация)
 ## [О проекте](https://github.com/Liks-Lee/231-3211_Metodi/wiki/О-проекте)
 ## [Ход работы](https://github.com/Liks-Lee/231-3211_Metodi/wiki/Ход-работы)
 
